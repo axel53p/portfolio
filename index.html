@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Axel Vanachter – Portfolio</title>
+<meta name="claude:search" content="Portfolio d'étudiant en BUT Informatique orienté réseaux et déploiement. Présente ses projets avec leurs schémas : modèle de données de capteurs, organisation agile d'une application web, jeu de Puissance 4. Page claire en typographie large, type CV en ligne.">
+<meta name="description" content="Axel Vanachter, étudiant en BUT Informatique (réseaux et déploiement sécurisé). Projets : base de données de capteurs, application web PHP, jeu de Puissance 4 en Python.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/archivo@5/wdth.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <strong>Axel Vanachter</strong>
+  <nav aria-label="Sections">
+    <a href="#a-propos">À propos</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#contact">Contact</a>
+  </nav>
+</div></div>
+
+<header class="hero"><div class="wrap">
+  <h1>Axel<br>Vanachter</h1>
+  <p class="lead">Étudiant en 2e année de BUT Informatique à l'IUT de Maubeuge, parcours déploiement d'applications communicantes et sécurisées. Je travaille sur des bases de données, des applications web et l'administration de réseaux.</p>
+  <div class="status"><span class="led" aria-hidden="true"></span>Disponible pour un stage de 8 semaines à partir du 12 avril 2027</div>
+  <div class="links">
+    <a href="mailto:vanachter.axel@gmail.com">vanachter.axel@gmail.com</a>
+    <a href="https://github.com/axel53p">GitHub</a>
+    <a href="https://www.linkedin.com/in/axel-vanachter-72804a398">LinkedIn</a>
+    <a href="#projets">Voir les projets</a>
+  </div>
+</div></header>
+
+<main>
+<section id="a-propos"><div class="wrap">
+  <h2>À propos</h2>
+  <div class="about">
+    <p>Je m'appelle Axel Vanachter. Je suis en 2e année de BUT Informatique à l'IUT de Maubeuge (Université Polytechnique Hauts-de-France), dans le parcours déploiement d'applications communicantes et sécurisées.</p>
+    <p>Ce qui m'intéresse le plus, ce sont les réseaux, l'administration de systèmes Linux et le déploiement d'applications avec Docker et des serveurs web. J'aime aussi développer et travailler sur des bases de données. Je cherche un stage de 8 semaines à partir du 12 avril 2027 pour mettre ces compétences en pratique en entreprise.</p>
+    <p>En dehors de l'informatique, je fais de la course à pied et je joue aux échecs.</p>
+  </div>
+</div></section>
+
+<section id="competences"><div class="wrap">
+  <h2>Compétences</h2>
+  <p class="intro">Ce que j'ai pratiqué en cours, en TP et dans les projets ci-dessous.</p>
+  <dl class="skills">
+    <div><dt>Réseaux</dt><dd>Adressage IPv4 et IPv6, sous-réseaux CIDR, modèles OSI et TCP/IP, VLAN et routage inter-VLAN, NAT, ACL, SSH sur équipements Cisco, analyse de trames avec Wireshark.</dd></div>
+    <div><dt>Systèmes et déploiement</dt><dd>Linux, Bash, Docker et Docker Compose, Nginx en reverse proxy HTTPS, programmation système en C (processus, signaux, tubes).</dd></div>
+    <div><dt>Bases de données</dt><dd>PostgreSQL, SQL, modélisation, Liquibase, accès depuis Python avec psycopg3.</dd></div>
+    <div><dt>Développement</dt><dd>Python, Java (JUnit 5, JavaFX), PHP, C, HTML et CSS.</dd></div>
+    <div><dt>Sécurité</dt><dd>Moindre privilège, cloisonnement réseau, notions de cryptographie (RSA, Diffie-Hellman).</dd></div>
+    <div><dt>Travail en équipe</dt><dd>Git et GitHub, méthode agile (sprints, user stories), Trello.</dd></div>
+  </dl>
+</div></section>
+
+<section id="projets"><div class="wrap">
+  <h2>Projets</h2>
+  <p class="intro">Deux projets menés en équipe pendant mon BUT, de l'application web à la base de données, et un jeu en Python.</p>
+
+  <!-- SAÉ 3.01 -->
+  <article class="project">
+    <div>
+      <h3>Application web de gestion scientifique <span class="wip">En cours</span></h3>
+      <p class="meta">SAÉ 3.01, développement d'une application. 2026 – 2027, équipe de 5.</p>
+      <p>Le besoin : permettre aux chercheurs d'un laboratoire de déclarer leurs activités et de générer leurs rapports, y compris pour l'évaluation HCERES.</p>
+      <ul>
+        <li>Application client-serveur en PHP avec une base PostgreSQL dont le schéma est versionné avec Liquibase.</li>
+        <li>Droits par rôle vérifiés côté serveur : chercheur, responsable, RH, administrateur.</li>
+        <li>Méthode agile : user stories, sprints, suivi sur Trello, code sur Git.</li>
+        <li>Ma part : développement de pages PHP et réalisation de user stories.</li>
+        <li>Déploiement de l'application sur alwaysdata, base sur Supabase.</li>
+      </ul>
+      <ul class="tools" aria-label="Outils">
+        <li>PHP</li><li>PostgreSQL</li><li>Liquibase</li><li>Git</li><li>Trello</li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/visuel_sae301.png" width="665" height="282" loading="lazy"
+           alt="Organisation du projet : un sprint 0 de 2 semaines puis 4 sprints de 3 semaines, chacun avec planning, développement et revue avec le client ; rôles gérés par l'application : chercheur, responsable, RH, administrateur. Le client valide les user stories à la fin de chaque sprint.">
+    </figure>
+  </article>
+
+  <!-- SAÉ 2.04 -->
+  <article class="project">
+    <div>
+      <h3>Base de données de capteurs industriels</h3>
+      <p class="meta">SAÉ 2.04, exploitation d'une base de données. 2026, équipe de 4.</p>
+      <p>Le besoin : repérer à temps les capteurs déréglés d'une machine à papier, qui mettent en péril la qualité de la production.</p>
+      <ul>
+        <li>Extraction des mesures depuis PostgreSQL dans un notebook Jupyter, en Python avec psycopg3.</li>
+        <li>Cartes de contrôle et règles statistiques pour détecter les dérives, régression linéaire pour les mesurer.</li>
+        <li>Extension du modèle avec une table d'événements du cycle de vie des capteurs.</li>
+        <li>Requêtes SQL d'indicateurs de fiabilité : survie à un an, fréquence de réétalonnage.</li>
+      </ul>
+      <ul class="tools" aria-label="Outils">
+        <li>PostgreSQL</li><li>SQL</li><li>Python</li><li>psycopg3</li><li>Jupyter</li><li>DataGrip</li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/carte_controle_sae204.png" width="1387" height="490" loading="lazy"
+           alt="Carte de contrôle de l'erreur de mesure du capteur 1 sur une semaine : moyenne, limites à plus ou moins deux écarts-types, un point hors limite en rouge et une droite de régression sur les 10 derniers points, de pente négative">
+      <figcaption>Carte de contrôle d'un capteur sur une semaine. Chaque point est l'écart entre la mesure d'un technicien et celle du capteur. Les pointillés rouges sont les limites de tolérance (µ ± 2σ) : le point rouge les dépasse. La droite orange est la tendance des 10 dernières mesures, qui signale une dérive.</figcaption>
+    </figure>
+  </article>
+
+  <!-- Puissance 4 -->
+  <article class="project">
+    <div>
+      <h3>Puissance 4 avec interface graphique</h3>
+      <p class="meta">Projet de BUT 1re année, semestre 1 (2025), en Python avec Pygame.</p>
+      <p>Un jeu de Puissance 4 complet, avec un affichage graphique interactif.</p>
+      <ul>
+        <li>Interface graphique interactive réalisée avec Pygame.</li>
+        <li>Gestion des tours entre les deux joueurs.</li>
+        <li>Détection automatique de la victoire.</li>
+      </ul>
+      <ul class="tools" aria-label="Outils">
+        <li>Python</li><li>Pygame</li>
+      </ul>
+    </div>
+    <figure>
+      <img src="img/plateau_puissance4.png" width="1060" height="921" loading="lazy"
+           alt="Capture d'écran du jeu : plateau de Puissance 4 de 7 colonnes sur 6 lignes, le message « victoire jaune » et les boutons Rejouer et Quitter">
+      <figcaption>Capture d'écran du jeu : la partie s'arrête dès que quatre pions de la même couleur sont alignés.</figcaption>
+    </figure>
+  </article>
+</div></section>
+
+<section id="parcours"><div class="wrap">
+  <h2>Parcours</h2>
+  <p class="intro">Formation initiale.</p>
+  <ol class="timeline">
+    <li class="now"><span class="when">2025 – 2028, en 2e année</span><strong>BUT Informatique</strong>IUT de Maubeuge, Université Polytechnique Hauts-de-France. Parcours déploiement d'applications communicantes et sécurisées.</li>
+    <li><span class="when">2025</span><strong>Baccalauréat général</strong>Spécialités mathématiques et physique-chimie, option mathématiques expertes. Institution Jeanne d'Arc, Aulnoye-Aymeries.</li>
+  </ol>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="intro">Pour un stage de 8 semaines à partir du 12 avril 2027, écrivez-moi ou appelez-moi.</p>
+  <dl class="contact">
+    <div><dt>E-mail</dt><dd><a href="mailto:vanachter.axel@gmail.com">vanachter.axel@gmail.com</a></dd></div>
+    <div><dt>Téléphone</dt><dd><a href="tel:+33629389226">06 29 38 92 26</a></dd></div>
+    <div><dt>GitHub</dt><dd><a href="https://github.com/axel53p">github.com/axel53p</a></dd></div>
+    <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/axel-vanachter-72804a398">linkedin.com/in/axel-vanachter-72804a398</a></dd></div>
+    <div><dt>Ville</dt><dd>Maubeuge (59), permis B</dd></div>
+  </dl>
+</div></section>
+</main>
+
+<footer><div class="wrap">Axel Vanachter, 2026.</div></footer>
+
+</body>
+</html>
